@@ -1687,10 +1687,11 @@
         return;
       }
 
+      let settled = false;
       const timeoutId = setTimeout(() => {
-        if (!state.user) {
+        if (!settled && !state.user) {
           state.usingLocalFallback = true;
-          setSyncStatus('warn', 'Offline Mode (auth timeout — using local storage)');
+          setSyncStatus('warn', 'Offline Mode (auth timeout — local storage)');
         }
       }, 6000);
 
@@ -1702,6 +1703,7 @@
 
         onAuthStateChanged(auth, (user) => {
           if (!user) return;
+          settled = true;
           clearTimeout(timeoutId);
           state.user = user;
           state.usingLocalFallback = false;
@@ -1740,6 +1742,7 @@
 
         await signInAnonymously(auth);
       } catch (err) {
+        settled = true;
         clearTimeout(timeoutId);
         console.warn('Firebase init failed:', err);
         state.usingLocalFallback = true;
@@ -1914,8 +1917,7 @@
     // ----- CSV Export & Import -----
     function csvEscape(val) {
       const s = String(val ?? '');
-      return /[",
-]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+      return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
     }
 
     document.getElementById('btn-export-csv').addEventListener('click', () => {
@@ -1928,8 +1930,7 @@
         (d.shotShapes || []).join(';'),
         (d.beatInHistory || []).map(h => `${h.date}: ${h.note}`).join(' | ')
       ].map(csvEscape).join(','));
-      const csv = [headers.join(','), ...rows].join('
-');
+      const csv = [headers.join(','), ...rows].join('\n');
       const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
@@ -1951,9 +1952,7 @@
       if (!file) return;
       try {
         const text = await file.text();
-        const lines = text.split(/
-?
-/).filter(Boolean);
+        const lines = text.split(/\r?\n/).filter(Boolean);
         if (lines.length < 2) { showToast('CSV has no disc rows'); return; }
         let imported = 0;
         for (let i = 1; i < lines.length; i++) {
