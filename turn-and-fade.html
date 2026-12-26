@@ -97,12 +97,12 @@
 
       <!-- Desktop Navigation Tabs -->
       <nav class="hidden md:flex items-center bg-g-bg border border-g-border rounded-lg p-1 gap-1" aria-label="Primary Navigation">
-        <button data-tab="bag" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors bg-g-blue/15 text-g-blue">My Bag</button>
-        <button data-tab="compare" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors text-g-muted hover:text-g-text">Flight Compare</button>
-        <button data-tab="gaps" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors text-g-muted hover:text-g-text">Gap Finder</button>
-        <button data-tab="friends" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors text-g-muted hover:text-g-text flex items-center gap-1.5">
+        <button type="button" data-tab="bag" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors bg-g-blue/15 text-g-blue">My Bag</button>
+        <button type="button" data-tab="compare" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors text-g-muted hover:text-g-text">Flight Compare</button>
+        <button type="button" data-tab="gaps" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors text-g-muted hover:text-g-text">Gap Finder</button>
+        <button type="button" data-tab="friends" class="nav-tab px-3.5 py-1.5 rounded-lg text-sm font-medium transition-colors text-g-muted hover:text-g-text flex items-center gap-1.5">
           <span>Friends</span>
-          <span id="friends-count-pill" class="text-[10px] font-mono px-1.5 py-0.2 rounded bg-g-elevated text-g-muted">0</span>
+          <span id="friends-count-pill" class="text-[10px] font-mono px-1.5 py-0.5 rounded bg-g-elevated text-g-muted">0</span>
         </button>
       </nav>
 
@@ -110,12 +110,12 @@
       <div class="flex items-center gap-2">
         <!-- Unit Toggle (ft / m) -->
         <div class="flex items-center bg-g-bg border border-g-border rounded-lg p-0.5 text-xs font-mono font-semibold">
-          <button id="unit-ft" class="px-2.5 py-1 rounded-lg bg-g-blue text-g-bg transition-colors">ft</button>
-          <button id="unit-m" class="px-2.5 py-1 rounded-lg text-g-muted hover:text-g-text transition-colors">m</button>
+          <button type="button" id="unit-ft" class="px-2.5 py-1 rounded-lg bg-g-blue text-g-bg transition-colors">ft</button>
+          <button type="button" id="unit-m" class="px-2.5 py-1 rounded-lg text-g-muted hover:text-g-text transition-colors">m</button>
         </div>
 
         <!-- Add Disc Button -->
-        <button id="btn-open-add" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-g-blue hover:bg-g-blue/90 text-g-bg text-sm font-semibold transition-colors shadow-[0_0_16px_rgba(184,255,87,0.22)]">
+        <button type="button" id="btn-open-add" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-g-blue hover:bg-g-blue/90 text-g-bg text-sm font-semibold transition-colors shadow-[0_0_16px_rgba(184,255,87,0.22)]">
           <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
           <span class="hidden sm:inline">Add Disc</span>
         </button>
@@ -135,11 +135,11 @@
 
           <!-- Type Chips -->
           <div id="type-chips" class="flex items-center gap-1.5 shrink-0">
-            <button data-type="ALL" class="type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-blue text-g-bg border border-g-blue">All</button>
-            <button data-type="Putter" class="type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-elevated text-g-muted border border-g-border hover:text-g-text">Putter</button>
-            <button data-type="Midrange" class="type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-elevated text-g-muted border border-g-border hover:text-g-text">Midrange</button>
-            <button data-type="Fairway Driver" class="type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-elevated text-g-muted border border-g-border hover:text-g-text">Fairway</button>
-            <button data-type="Distance Driver" class="type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-elevated text-g-muted border border-g-border hover:text-g-text">Distance</button>
+            <button type="button" data-type="ALL" class="type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-blue text-g-bg border border-g-blue">All</button>
+            <button type="button" data-type="Putter" class="type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-elevated text-g-muted border border-g-border hover:text-g-text">Putter</button>
+            <button type="button" data-type="Midrange" class="type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-elevated text-g-muted border border-g-border hover:text-g-text">Midrange</button>
+            <button type="button" data-type="Fairway Driver" class="type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-elevated text-g-muted border border-g-border hover:text-g-text">Fairway</button>
+            <button type="button" data-type="Distance Driver" class="type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-elevated text-g-muted border border-g-border hover:text-g-text">Distance</button>
           </div>
         </div>
 
@@ -166,7 +166,7 @@
         <button id="btn-export-csv" type="button" class="px-2.5 py-1 rounded bg-g-elevated border border-g-border text-[11px] text-g-text hover:border-g-blue hover:text-g-blue transition-colors">Export CSV</button>
         <button id="btn-import-csv" type="button" class="px-2.5 py-1 rounded bg-g-elevated border border-g-border text-[11px] text-g-muted hover:text-g-text hover:border-g-blue transition-colors">Import CSV</button>
         <input id="csv-import-input" type="file" accept=".csv,text/csv" class="hidden" />
-        <button id="btn-seed-toggle" class="hidden text-g-green hover:underline font-medium">Clear Sample Discs</button>
+        <button id="btn-seed-toggle" type="button" class="hidden text-g-green hover:underline font-medium">Clear Sample Discs</button>
       </div>
     </div>
 
@@ -202,7 +202,7 @@
       <div id="bag-empty" class="hidden bg-g-surface border border-dashed border-g-border rounded-lg p-12 text-center">
         <p class="text-g-text font-medium mb-1">No discs match your current filters</p>
         <p class="text-xs text-g-muted mb-4">Try clearing your search or add a new disc to your bag.</p>
-        <button id="btn-empty-add" class="px-4 py-2 rounded-lg bg-g-blue text-g-bg text-sm font-semibold hover:bg-g-blue/90">Add First Disc</button>
+        <button type="button" id="btn-empty-add" class="px-4 py-2 rounded-lg bg-g-blue text-g-bg text-sm font-semibold hover:bg-g-blue/90">Add First Disc</button>
       </div>
     </section>
 
@@ -228,29 +228,29 @@
             <div class="flex flex-wrap items-center gap-2">
               <!-- Handedness Toggle -->
               <div class="flex items-center bg-g-bg border border-g-border rounded-lg p-0.5 text-xs font-mono font-semibold">
-                <button id="throw-rhbh" class="px-2.5 py-1 rounded-lg bg-g-elevated text-g-blue transition-colors">RHBH</button>
-                <button id="throw-lhbh" class="px-2.5 py-1 rounded-lg text-g-muted hover:text-g-text transition-colors">LHBH</button>
+                <button type="button" id="throw-rhbh" class="px-2.5 py-1 rounded-lg bg-g-elevated text-g-blue transition-colors">RHBH</button>
+                <button type="button" id="throw-lhbh" class="px-2.5 py-1 rounded-lg text-g-muted hover:text-g-text transition-colors">LHBH</button>
               </div>
-              <button id="btn-select-all" class="px-2.5 py-1 rounded-lg bg-g-elevated border border-g-border text-xs font-mono text-g-text hover:bg-g-hover">ALL</button>
-              <button id="btn-clear-all" class="px-2.5 py-1 rounded-lg bg-g-elevated border border-g-border text-xs font-mono text-g-muted hover:text-g-text">NONE</button>
+              <button type="button" id="btn-select-all" class="px-2.5 py-1 rounded-lg bg-g-elevated border border-g-border text-xs font-mono text-g-text hover:bg-g-hover">ALL</button>
+              <button type="button" id="btn-clear-all" class="px-2.5 py-1 rounded-lg bg-g-elevated border border-g-border text-xs font-mono text-g-muted hover:text-g-text">NONE</button>
             </div>
           </div>
 
           <!-- Animated Playback & Zoom Toolbar -->
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5 bg-g-bg border border-g-border rounded-lg px-2.5 py-1.5">
             <div class="flex items-center gap-1.5">
-              <button id="btn-play-throw" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-g-blue text-g-bg text-xs font-mono font-bold hover:bg-g-blue/90 transition-colors">
+              <button type="button" id="btn-play-throw" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-g-blue text-g-bg text-xs font-mono font-bold hover:bg-g-blue/90 transition-colors">
                 <svg id="play-icon" class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                 <span id="play-label">PLAY</span>
               </button>
-              <button id="btn-reset-throw" class="px-2.5 py-1 rounded-lg bg-g-elevated border border-g-border text-xs font-mono text-g-muted hover:text-g-text">RESET</button>
+              <button type="button" id="btn-reset-throw" class="px-2.5 py-1 rounded-lg bg-g-elevated border border-g-border text-xs font-mono text-g-muted hover:text-g-text">RESET</button>
               <span id="playback-pct" class="text-[11px] font-mono text-g-muted ml-1">100%</span>
             </div>
             <div class="flex items-center gap-1.5">
-              <button id="btn-zoom-out" title="Zoom Out" class="w-7 h-7 rounded-lg bg-g-elevated border border-g-border text-xs font-mono text-g-text hover:bg-g-hover flex items-center justify-center">−</button>
+              <button type="button" id="btn-zoom-out" title="Zoom Out" class="w-7 h-7 rounded-lg bg-g-elevated border border-g-border text-xs font-mono text-g-text hover:bg-g-hover flex items-center justify-center">−</button>
               <span id="zoom-label" class="text-[11px] font-mono text-g-muted min-w-[38px] text-center">1.0x</span>
-              <button id="btn-zoom-in" title="Zoom In" class="w-7 h-7 rounded-lg bg-g-elevated border border-g-border text-xs font-mono text-g-text hover:bg-g-hover flex items-center justify-center">+</button>
-              <button id="btn-reset-view" class="px-2 py-1 rounded-lg bg-g-elevated border border-g-border text-[11px] font-mono text-g-muted hover:text-g-text">Reset View</button>
+              <button type="button" id="btn-zoom-in" title="Zoom In" class="w-7 h-7 rounded-lg bg-g-elevated border border-g-border text-xs font-mono text-g-text hover:bg-g-hover flex items-center justify-center">+</button>
+              <button type="button" id="btn-reset-view" class="px-2 py-1 rounded-lg bg-g-elevated border border-g-border text-[11px] font-mono text-g-muted hover:text-g-text">Reset View</button>
             </div>
           </div>
 
@@ -358,7 +358,7 @@
           </div>
           <div class="flex items-center gap-2 bg-g-bg border border-g-border rounded-lg p-2">
             <code id="my-friend-code" class="flex-1 text-center font-mono text-base sm:text-lg font-bold tracking-widest text-g-blue select-all">TF-0000-0000</code>
-            <button id="btn-copy-code" class="px-3 py-1.5 rounded-lg bg-g-elevated hover:bg-g-hover border border-g-border text-xs font-mono font-semibold text-g-text transition-colors shrink-0">COPY</button>
+            <button type="button" id="btn-copy-code" class="px-3 py-1.5 rounded-lg bg-g-elevated hover:bg-g-hover border border-g-border text-xs font-mono font-semibold text-g-text transition-colors shrink-0">COPY</button>
           </div>
         </div>
 
@@ -404,23 +404,23 @@
 
   <!-- One-Handed Floating Bottom Pill Navigation Bar -->
   <nav class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 bg-g-surface/90 backdrop-blur-xl border border-g-border/90 rounded-full px-1.5 py-1.5 flex items-center gap-0.5 shadow-[0_8px_32px_rgba(0,0,0,0.65)] md:hidden">
-    <button data-tab="bag" class="nav-tab flex items-center gap-1 px-2.5 py-2 rounded-full text-g-blue bg-g-blue/15 text-[11px] font-medium transition-colors">
+    <button type="button" data-tab="bag" class="nav-tab flex items-center gap-1 px-2.5 py-2 rounded-full text-g-blue bg-g-blue/15 text-[11px] font-medium transition-colors">
       <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 2v4M16 2v4"/></svg>
       <span>Bag</span>
     </button>
-    <button data-tab="compare" class="nav-tab flex items-center gap-1 px-2.5 py-2 rounded-full text-g-muted text-[11px] font-medium transition-colors">
+    <button type="button" data-tab="compare" class="nav-tab flex items-center gap-1 px-2.5 py-2 rounded-full text-g-muted text-[11px] font-medium transition-colors">
       <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 19c4-6 10-8 18-14"/><path d="M3 15c5-4 11-5 18-7" opacity="0.6"/></svg>
       <span>Compare</span>
     </button>
-    <button data-tab="gaps" class="nav-tab flex items-center gap-1 px-2.5 py-2 rounded-full text-g-muted text-[11px] font-medium transition-colors">
+    <button type="button" data-tab="gaps" class="nav-tab flex items-center gap-1 px-2.5 py-2 rounded-full text-g-muted text-[11px] font-medium transition-colors">
       <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1" stroke-dasharray="2 2"/></svg>
       <span>Gaps</span>
     </button>
-    <button data-tab="friends" class="nav-tab flex items-center gap-1 px-2.5 py-2 rounded-full text-g-muted text-[11px] font-medium transition-colors">
+    <button type="button" data-tab="friends" class="nav-tab flex items-center gap-1 px-2.5 py-2 rounded-full text-g-muted text-[11px] font-medium transition-colors">
       <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
       <span>Friends</span>
     </button>
-    <button id="btn-float-add" class="flex items-center gap-1 px-3 py-2 rounded-full bg-g-blue text-g-bg text-[11px] font-bold shadow-[0_0_12px_rgba(184,255,87,0.3)] ml-0.5">
+    <button type="button" id="btn-float-add" class="flex items-center gap-1 px-3 py-2 rounded-full bg-g-blue text-g-bg text-[11px] font-bold shadow-[0_0_12px_rgba(184,255,87,0.3)] ml-0.5">
       <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
     </button>
   </nav>
@@ -433,7 +433,7 @@
         <div class="flex-1 min-w-0">
           <div class="flex items-center justify-between gap-2">
             <h4 id="caddy-name" class="text-base font-semibold text-g-text truncate"></h4>
-            <button id="btn-close-caddy" class="p-1 rounded-lg text-g-muted hover:text-g-text hover:bg-g-elevated">
+            <button type="button" id="btn-close-caddy" class="p-1 rounded-lg text-g-muted hover:text-g-text hover:bg-g-elevated">
               <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
             </button>
           </div>
@@ -447,7 +447,7 @@
       </div>
       <div class="mt-3 pt-3 border-t border-g-border flex items-center justify-between">
         <span id="caddy-stab" class="text-xs font-mono text-g-muted"></span>
-        <button id="btn-caddy-edit" class="px-3.5 py-1.5 rounded-lg bg-g-blue text-g-bg text-xs font-bold hover:bg-g-blue/90">Edit Disc</button>
+        <button type="button" id="btn-caddy-edit" class="px-3.5 py-1.5 rounded-lg bg-g-blue text-g-bg text-xs font-bold hover:bg-g-blue/90">Edit Disc</button>
       </div>
     </div>
   </div>
@@ -457,7 +457,7 @@
     <div class="bg-g-surface border border-g-border rounded-lg w-full max-w-3xl max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
       <div class="px-5 py-4 border-b border-g-border flex items-center justify-between">
         <h2 id="modal-title" class="text-lg font-semibold text-g-text">Add Disc</h2>
-        <button id="btn-close-modal" class="p-1.5 rounded-lg text-g-muted hover:text-g-text hover:bg-g-elevated">
+        <button type="button" id="btn-close-modal" class="p-1.5 rounded-lg text-g-muted hover:text-g-text hover:bg-g-elevated">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
         </button>
       </div>
@@ -625,8 +625,18 @@
 
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
     import { getFirestore, collection, doc, setDoc, deleteDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    const FIREBASE_CONFIG = {
+      apiKey: "AIzaSyA_BbBokO5Q8KoztPWSPPvFMWa70-xYWVw",
+      authDomain: "turn-and-fade.firebaseapp.com",
+      projectId: "turn-and-fade",
+      storageBucket: "turn-and-fade.firebasestorage.app",
+      messagingSenderId: "600837078713",
+      appId: "1:600837078713:web:fd9ea2fa58df3aaeeaa568",
+      measurementId: "G-5F7CEG3LNX"
+    };
 
     const DEFAULT_BAGS = ['Main Bag', 'Glow Bag', 'Extras'];
     const SHOT_SHAPES = ['Hyzer Flip', 'Roller', 'Flex Forehand', 'Spike Hyzer', 'Approach', 'Turnover', 'Straight / Tunnel'];
@@ -636,10 +646,10 @@
     const LS_CODE_KEY = 'turn_and_fade_code_v1';
 
     const SAMPLE_DISCS = [
-      { id: 'sample-destroyer', name: 'Destroyer', brand: 'Innova', plastic: 'Star', type: 'Distance Driver', speed: 12, glide: 5, turn: -1, fade: 3, weight: 175, color: '#70A1FF', wear: 'Seasoned', bag: 'Main Bag', stabilityOverride: 'AUTO', isSample: true },
-      { id: 'sample-leopard3', name: 'Leopard3', brand: 'Innova', plastic: 'Champion', type: 'Fairway Driver', speed: 7, glide: 5, turn: -2, fade: 1, weight: 172, color: '#FF9F43', wear: 'Beat-in', bag: 'Main Bag', stabilityOverride: 'AUTO', isSample: true },
-      { id: 'sample-buzzz', name: 'Buzzz', brand: 'Discraft', plastic: 'ESP', type: 'Midrange', speed: 5, glide: 4, turn: -1, fade: 1, weight: 177, color: '#B8FF57', wear: 'Lightly Used', bag: 'Main Bag', stabilityOverride: 'AUTO', isSample: true },
-      { id: 'sample-aviar', name: 'Aviar', brand: 'Innova', plastic: 'DX', type: 'Putter', speed: 2, glide: 3, turn: 0, fade: 1, weight: 175, color: '#E2E8F0', wear: 'Brand New', bag: 'Main Bag', stabilityOverride: 'AUTO', isSample: true },
+      { id: 'sample-destroyer', name: 'Destroyer', brand: 'Innova', plastic: 'Star', type: 'Distance Driver', speed: 12, glide: 5, turn: -1, fade: 3, weight: 175, replacementCost: 19, color: '#70A1FF', wear: 'Seasoned', wearSlider: 50, shotShapes: ['Flex Forehand'], beatInHistory: [], bag: 'Main Bag', stabilityOverride: 'AUTO', isSample: true },
+      { id: 'sample-leopard3', name: 'Leopard3', brand: 'Innova', plastic: 'Champion', type: 'Fairway Driver', speed: 7, glide: 5, turn: -2, fade: 1, weight: 172, replacementCost: 17, color: '#FF9F43', wear: 'Beat-in', wearSlider: 75, shotShapes: ['Hyzer Flip', 'Turnover'], beatInHistory: [], bag: 'Main Bag', stabilityOverride: 'AUTO', isSample: true },
+      { id: 'sample-buzzz', name: 'Buzzz', brand: 'Discraft', plastic: 'ESP', type: 'Midrange', speed: 5, glide: 4, turn: -1, fade: 1, weight: 177, replacementCost: 18, color: '#B8FF57', wear: 'Lightly Used', wearSlider: 25, shotShapes: ['Straight / Tunnel'], beatInHistory: [], bag: 'Main Bag', stabilityOverride: 'AUTO', isSample: true },
+      { id: 'sample-aviar', name: 'Aviar', brand: 'Innova', plastic: 'DX', type: 'Putter', speed: 2, glide: 3, turn: 0, fade: 1, weight: 175, replacementCost: 11, color: '#E2E8F0', wear: 'Brand New', wearSlider: 0, shotShapes: ['Approach'], beatInHistory: [], bag: 'Main Bag', stabilityOverride: 'AUTO', isSample: true },
     ];
 
     const DEMO_FRIEND = {
@@ -648,10 +658,10 @@
       name: 'Alex M.',
       isDemo: true,
       discs: [
-        { id: 'alex-wraith', name: 'Wraith', brand: 'Innova', plastic: 'Star', type: 'Distance Driver', speed: 11, glide: 5, turn: -1, fade: 3, weight: 171, color: '#A29BFE', wear: 'Seasoned', bag: 'Tournament Bag', stabilityOverride: 'AUTO' },
-        { id: 'alex-firebird', name: 'Firebird', brand: 'Innova', plastic: 'Champion', type: 'Fairway Driver', speed: 9, glide: 3, turn: 0, fade: 4, weight: 175, color: '#70A1FF', wear: 'Brand New', bag: 'Tournament Bag', stabilityOverride: 'AUTO' },
-        { id: 'alex-hex', name: 'Hex', brand: 'Axiom', plastic: 'Neutron', type: 'Midrange', speed: 5, glide: 5, turn: -1, fade: 1, weight: 177, color: '#48DBFB', wear: 'Lightly Used', bag: 'Tournament Bag', stabilityOverride: 'AUTO' },
-        { id: 'alex-envy', name: 'Envy', brand: 'Axiom', plastic: 'Electron', type: 'Putter', speed: 3, glide: 3, turn: -1, fade: 2, weight: 174, color: '#FF6B6B', wear: 'Beat-in', bag: 'Tournament Bag', stabilityOverride: 'AUTO' }
+        { id: 'alex-wraith', name: 'Wraith', brand: 'Innova', plastic: 'Star', type: 'Distance Driver', speed: 11, glide: 5, turn: -1, fade: 3, weight: 171, color: '#A29BFE', wear: 'Seasoned', wearSlider: 50, bag: 'Tournament Bag', stabilityOverride: 'AUTO' },
+        { id: 'alex-firebird', name: 'Firebird', brand: 'Innova', plastic: 'Champion', type: 'Fairway Driver', speed: 9, glide: 3, turn: 0, fade: 4, weight: 175, color: '#70A1FF', wear: 'Brand New', wearSlider: 0, bag: 'Tournament Bag', stabilityOverride: 'AUTO' },
+        { id: 'alex-hex', name: 'Hex', brand: 'Axiom', plastic: 'Neutron', type: 'Midrange', speed: 5, glide: 5, turn: -1, fade: 1, weight: 177, color: '#48DBFB', wear: 'Lightly Used', wearSlider: 25, bag: 'Tournament Bag', stabilityOverride: 'AUTO' },
+        { id: 'alex-envy', name: 'Envy', brand: 'Axiom', plastic: 'Electron', type: 'Putter', speed: 3, glide: 3, turn: -1, fade: 2, weight: 174, color: '#FF6B6B', wear: 'Beat-in', wearSlider: 75, bag: 'Tournament Bag', stabilityOverride: 'AUTO' }
       ]
     };
 
@@ -666,7 +676,7 @@
       typeFilter: 'ALL',
       shotFilter: 'ALL',
       bagFilter: 'ALL',
-      ownerFilter: 'ALL', // 'ALL' | 'ME' | friend.id
+      ownerFilter: 'ALL',
       search: '',
       hoveredId: null,
       editingId: null,
@@ -677,7 +687,6 @@
       windSpeed: 0,
       db: null,
       user: null,
-      appId: typeof __app_id !== 'undefined' ? __app_id : 'turn-and-fade-default',
       usingLocalFallback: false,
       zoom: 1,
       panX: 0,
@@ -686,12 +695,43 @@
       playbackT: 1,
       playbackRaf: null,
       playbackLastTs: 0,
-      caddyDiscId: null
+      caddyDiscId: null,
+      unsubDiscs: null,
+      unsubFriends: null
     };
 
     // ----- Utility Functions -----
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
     function showToast(msg) {
       const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.add('hidden'), 2600);
+    }
+
+    function getMyFriendCode() {
+      try {
+        let code = localStorage.getItem(LS_CODE_KEY);
+        if (!code) {
+          const rand = () => Math.random().toString(36).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 4).padEnd(4, '7');
+          code = `TF-${rand()}-${rand()}`;
+          localStorage.setItem(LS_CODE_KEY, code);
+        }
+        return code;
+      } catch {
+        return 'TF-7K4M-9P2Q';
+      }
+    }
+
     function wearDelta(discOrWear) {
       if (discOrWear && typeof discOrWear === 'object') {
         const pct = Number(discOrWear.wearSlider);
@@ -746,6 +786,10 @@
     function getFlightStrokeColors(disc) {
       const val = calcStabilityValue(disc);
       if (val >= 1.25) return { core: '#70A1FF', glow: '#A29BFE' };
+      if (val <= -0.75) return { core: '#FF9F43', glow: '#FDD663' };
+      return { core: '#48DBFB', glow: '#B8FF57' };
+    }
+
     function isBeatInWear(disc) {
       if (disc && typeof disc === 'object' && disc.wearSlider !== undefined) {
         return Number(disc.wearSlider) >= 20;
@@ -787,7 +831,19 @@
         return true;
       }).sort((a, b) => (b.speed - a.speed) || a.name.localeCompare(b.name));
     }
-    // ----- Physics-Based Flight Curve Generation (with Wind Simulator) -----
+
+    function getComparePool() {
+      const mine = state.discs.map(d => ({ ...d, ownerId: 'ME', ownerName: 'My Bag', isFriendDisc: false }));
+      const friendDiscs = state.friends.flatMap(f =>
+        (f.discs || []).map(d => ({ ...d, ownerId: f.id, ownerName: f.name || f.code, isFriendDisc: true }))
+      );
+      const combined = [...mine, ...friendDiscs];
+      if (state.ownerFilter === 'ME') return combined.filter(d => d.ownerId === 'ME');
+      if (state.ownerFilter !== 'ALL') return combined.filter(d => d.ownerId === state.ownerFilter);
+      return combined;
+    }
+
+    // ----- Physics-Based Flight Curve Generation -----
     function generateFlightPoints(disc, handedness = 'RHBH', forceBrandNew = false, wind = null) {
       const w = forceBrandNew ? { turn: 0, fade: 0 } : wearDelta(disc);
       const speed = Number(disc.speed) || 5;
@@ -795,25 +851,24 @@
       let fade = Math.max(0, (Number(disc.fade) || 0) + w.fade);
       let dist = calcDistanceFeet(disc);
 
-      // Apply Weather / Wind physics when provided
       const wSpd = wind ? Number(wind.speed) || 0 : 0;
       const wDir = wind ? wind.dir || 'calm' : 'calm';
       let crossPushPerFt = 0;
 
       if (wSpd > 0 && wDir !== 'calm') {
-        const wf = wSpd / 10; // normalized around 10 mph
+        const wf = wSpd / 10;
         if (wDir === 'head') {
-          turn -= 0.75 * wf;          // more high-speed turn (understable)
+          turn -= 0.75 * wf;
           fade = Math.max(0, fade - 0.15 * wf);
           dist = Math.min(480, dist * (1 + 0.04 * wf));
         } else if (wDir === 'tail') {
-          turn += 0.65 * wf;          // less turn (overstable)
-          fade += 0.55 * wf;          // harder fade
+          turn += 0.65 * wf;
+          fade += 0.55 * wf;
           dist = Math.max(120, dist * (1 - 0.045 * wf));
         } else if (wDir === 'l2r') {
-          crossPushPerFt = 0.11 * wf; // pushes flight right (+X)
+          crossPushPerFt = 0.11 * wf;
         } else if (wDir === 'r2l') {
-          crossPushPerFt = -0.11 * wf; // pushes flight left (-X)
+          crossPushPerFt = -0.11 * wf;
         }
       }
 
@@ -830,7 +885,6 @@
         const fadeCurve = Math.pow(Math.max(0, (t - 0.38) / 0.62), 2.15) * leftFadeFt;
         let x = turnCurve - fadeCurve;
         if (handedness === 'LHBH') x = -x;
-        // Crosswind pushes laterally in real fairway coordinates regardless of handedness
         x += crossPushPerFt * y * (0.4 + 0.6 * t);
         pts.push({ x, y });
       }
@@ -949,7 +1003,7 @@
 
       discsToDraw.forEach((disc) => {
         const activeWind = isMini ? null : { dir: state.windDir, speed: state.windSpeed };
-        const { pts, dist } = generateFlightPoints(disc, options.handedness || state.handedness, false, activeWind);
+        const { pts } = generateFlightPoints(disc, options.handedness || state.handedness, false, activeWind);
         const colors = getFlightStrokeColors(disc);
         const isDimmed = state.hoveredId && state.hoveredId !== disc.id && !isMini;
         const isHighlighted = (state.hoveredId === disc.id || state.caddyDiscId === disc.id) && !isMini;
@@ -973,9 +1027,49 @@
             else ctx.lineTo(toX(p.x), toY(p.y));
           });
           ctx.stroke();
-          ctx.restore();
+          ctx.setLineDash([]);
+          ctx.globalAlpha = isDimmed ? 0.14 : 1;
+        }
 
-      // Wind Vector Arrow Badge on Radar Chart
+        ctx.strokeStyle = colors.core;
+        ctx.shadowColor = colors.core;
+        ctx.shadowBlur = isHighlighted ? 14 : 7;
+        ctx.lineWidth = (isHighlighted ? 3.8 : 2.5) / zoom;
+        if (disc.isFriendDisc) ctx.setLineDash([7 / zoom, 4 / zoom]);
+        ctx.beginPath();
+        const hitPts = [];
+        for (let i = 0; i <= maxIdx; i++) {
+          const px = toX(pts[i].x);
+          const py = toY(pts[i].y);
+          if (i === 0) ctx.moveTo(px, py);
+          else ctx.lineTo(px, py);
+          hitPts.push({ x: px, y: py });
+        }
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.shadowBlur = 0;
+
+        const endPt = pts[maxIdx];
+        const ex = toX(endPt.x);
+        const ey = toY(endPt.y);
+        ctx.fillStyle = disc.color || colors.core;
+        ctx.beginPath();
+        ctx.arc(ex, ey, (isHighlighted ? 5.5 : 4) / zoom, 0, Math.PI * 2);
+        ctx.fill();
+
+        if (!isMini) {
+          ctx.fillStyle = '#E8EAED';
+          ctx.font = `600 10px "JetBrains Mono", monospace`;
+          ctx.textAlign = 'left';
+          ctx.fillText(disc.isFriendDisc ? `${disc.name} (${disc.ownerName})` : disc.name, ex + 7 / zoom, ey);
+          canvas._hitDiscs.push({ disc, pts: hitPts, ex, ey });
+        }
+
+        ctx.restore();
+      });
+
+      ctx.restore();
+
       if (!isMini && state.windSpeed > 0 && state.windDir !== 'calm') {
         const arrows = { head: '↓', tail: '↑', l2r: '→', r2l: '←' };
         const labels = { head: 'HEAD', tail: 'TAIL', l2r: 'L→R', r2l: 'R→L' };
@@ -985,7 +1079,8 @@
         ctx.strokeStyle = 'rgba(184,255,87,0.45)';
         ctx.lineWidth = 1;
         ctx.beginPath();
-        ctx.roundRect(12, 12, 124, 24, 6);
+        if (ctx.roundRect) ctx.roundRect(12, 12, 124, 24, 6);
+        else ctx.rect(12, 12, 124, 24);
         ctx.fill();
         ctx.stroke();
         ctx.fillStyle = '#B8FF57';
@@ -997,41 +1092,18 @@
       }
     }
 
-    function renderGapFinderView(discs) {
-      const tiers = [
-        { label: 'Distance (11–14)', min: 11, max: 15 },
-        { label: 'Control / Hybrid (9–10)', min: 9, max: 10.5 },
-        { label: 'Fairway (6–8)', min: 6, max: 8.5 },
-        { label: 'Midrange (4–5)', min: 4, max: 5.5 },
-        { label: 'Putter / Approach (1–3)', min: 1, max: 3.5 }
-      ];
-      const stabs = ['Very Understable', 'Understable', 'Neutral', 'Overstable', 'Very Overstable'];
+    // ----- Rendering Helpers -----
+    function renderBagDropdowns() {
+      const bags = getAllBags();
+      const filterEl = document.getElementById('bag-filter');
+      const prevFilter = state.bagFilter;
+      filterEl.innerHTML = `<option value="ALL">All Bags</option>` + bags.map(b => `<option value="${escapeHtml(b)}">${escapeHtml(b)}</option>`).join('');
+      filterEl.value = bags.includes(prevFilter) ? prevFilter : 'ALL';
 
-      const matrix = document.getElementById('gap-matrix');
-      let html = `<div class="text-[11px] font-mono font-semibold text-g-muted uppercase px-2 py-2">Speed Tier</div>`;
-      stabs.forEach(s => {
-        html += `<div class="text-[10px] font-mono font-semibold text-g-muted uppercase text-center px-1 py-2">${s.replace('Very ', 'V. ')}</div>`;
-      });
+      const formEl = document.getElementById('f-bag');
+      formEl.innerHTML = bags.map(b => `<option value="${escapeHtml(b)}">${escapeHtml(b)}</option>`).join('');
+    }
 
-      const gapFindings = [];
-      tiers.forEach(tier => {
-        html += `<div class="flex items-center px-2 py-2 text-xs font-medium text-g-text bg-g-bg rounded-lg border border-g-border">${tier.label}</div>`;
-        const rowDiscs = discs.filter(d => d.speed >= tier.min && d.speed <= tier.max);
-        stabs.forEach(stab => {
-          const matches = rowDiscs.filter(d => getStabilityLabel(d) === stab);
-          if (matches.length > 0) {
-            html += `<div class="p-2 rounded-lg bg-g-blue/10 border border-g-blue/40 flex flex-wrap gap-1 content-start min-h-[54px]">
-              ${matches.map(m => `<span class="text-[10px] font-mono font-semibold px-1.5 py-0.5 rounded bg-g-bg text-g-text border border-g-border truncate max-w-full">${escapeHtml(m.name)}</span>`).join('')}
-            </div>`;
-          } else {
-            html += `<div class="p-2 rounded-lg bg-g-bg border border-dashed border-g-border/80 flex items-center justify-center min-h-[54px]">
-              <span class="text-[10px] font-mono text-g-muted/50">Gap</span>
-            </div>`;
-            if (stab !== 'Very Understable' && stab !== 'Very Overstable') {
-              gapFindings.push({ tier: tier.label, stab });
-            }
-          }
-        });
     function renderBagTelemetry(discs) {
       const count = discs.length;
       const totalGrams = discs.reduce((s, d) => s + (Number(d.weight) || 175), 0);
@@ -1087,7 +1159,7 @@
           : '';
 
         return `
-          <article class="bg-g-surface hover:bg-g-elevated border border-g-border rounded-lg p-4 flex flex-col gap-3 transition-all cursor-pointer group" style="box-shadow: 0 0 0 1px ${discColor}33, 0 6px 24px -10px ${discColor}55;" data-edit-id="${d.id}">
+          <article class="bg-g-surface hover:bg-g-elevated border border-g-border rounded-lg p-4 flex flex-col gap-3 transition-all cursor-pointer group" style="box-shadow: 0 0 0 1px ${discColor}33, 0 6px 24px -10px ${discColor}55;" data-edit-id="${escapeHtml(d.id)}">
             <div class="flex items-start gap-3">
               <div class="w-14 h-14 rounded-full overflow-hidden border-2 shrink-0" style="border-color:${discColor}; box-shadow: 0 0 12px ${discColor}44">${thumb}</div>
               <div class="flex-1 min-w-0">
@@ -1118,13 +1190,177 @@
         `;
       }).join('');
 
+      grid.querySelectorAll('[data-edit-id]').forEach(card => {
+        card.addEventListener('click', () => openModalForEdit(card.dataset.editId));
+      });
+    }
+
+    function renderOwnerChips() {
+      const container = document.getElementById('owner-chips');
+      const owners = [
+        { id: 'ALL', label: 'Everyone' },
+        { id: 'ME', label: 'My Bag' },
+        ...state.friends.map(f => ({ id: f.id, label: f.name || f.code }))
+      ];
+      container.innerHTML = owners.map(o => {
+        const active = state.ownerFilter === o.id;
+        return `<button type="button" data-owner="${escapeHtml(o.id)}" class="owner-chip px-2.5 py-1 rounded-full text-[11px] font-mono border transition-colors ${active ? 'bg-g-blue text-g-bg border-g-blue font-semibold' : 'bg-g-bg text-g-muted border-g-border hover:text-g-text'}">${escapeHtml(o.label)}</button>`;
+      }).join('');
+      container.querySelectorAll('.owner-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.ownerFilter = btn.dataset.owner;
+          renderAll();
+        });
+      });
+    }
+
+    function renderCompareView(pool) {
+      renderOwnerChips();
+      const selected = pool.filter(d => state.selectedIds.has(d.id));
+      document.getElementById('selected-count-badge').textContent = `${selected.length} selected`;
+
+      const list = document.getElementById('compare-list');
+      list.innerHTML = pool.map(d => {
+        const checked = state.selectedIds.has(d.id);
+        const color = d.color || '#B8FF57';
+        return `
+          <label class="flex items-center gap-2.5 p-2.5 rounded-lg border cursor-pointer transition-colors ${checked ? 'bg-g-bg border-g-blue/50' : 'bg-g-bg/50 border-g-border hover:bg-g-elevated'}" data-hover-id="${escapeHtml(d.id)}">
+            <input type="checkbox" class="compare-check accent-[#B8FF57] rounded" data-id="${escapeHtml(d.id)}" ${checked ? 'checked' : ''} />
+            <span class="w-2.5 h-2.5 rounded-full shrink-0" style="background:${color}"></span>
+            <div class="flex-1 min-w-0">
+              <div class="text-xs font-semibold text-g-text truncate">${escapeHtml(d.name)}</div>
+              <div class="text-[10px] font-mono text-g-muted truncate">${escapeHtml(d.ownerName || d.bag || 'Main Bag')} · ${d.speed}/${d.glide}/${d.turn}/${d.fade}</div>
+            </div>
+            <span class="text-[11px] font-mono text-g-blue shrink-0">${formatDist(calcDistanceFeet(d))}</span>
+          </label>
+        `;
+      }).join('');
+
+      list.querySelectorAll('.compare-check').forEach(cb => {
+        cb.addEventListener('change', () => {
+          if (cb.checked) state.selectedIds.add(cb.dataset.id);
+          else state.selectedIds.delete(cb.dataset.id);
+          renderCompareView(getComparePool());
+        });
+      });
+      list.querySelectorAll('[data-hover-id]').forEach(row => {
+        row.addEventListener('mouseenter', () => { state.hoveredId = row.dataset.hoverId; redrawCompare(); });
+        row.addEventListener('mouseleave', () => { state.hoveredId = null; redrawCompare(); });
+      });
+
+      const tbody = document.getElementById('compare-table-body');
+      tbody.innerHTML = selected.map(d => `
+        <tr class="hover:bg-g-elevated/60">
+          <td class="px-4 py-2.5 font-medium text-g-text">${escapeHtml(d.name)}</td>
+          <td class="px-3 py-2.5 font-mono text-g-muted">${escapeHtml(d.ownerName || 'My Bag')}</td>
+          <td class="px-3 py-2.5 text-g-muted">${escapeHtml(d.type)}</td>
+          <td class="px-3 py-2.5 text-center font-mono text-g-blue">${d.speed} / ${d.glide} / ${d.turn} / ${d.fade}</td>
+          <td class="px-3 py-2.5 text-g-muted">${escapeHtml(getStabilityLabel(d))}</td>
+          <td class="px-3 py-2.5 font-mono text-g-muted">${escapeHtml(d.wear || 'Brand New')}</td>
+          <td class="px-3 py-2.5 text-right font-mono font-semibold text-g-text">${formatDist(calcDistanceFeet(d))}</td>
+        </tr>
+      `).join('') || `<tr><td colspan="7" class="px-4 py-6 text-center text-g-muted">Select discs above to compare specs.</td></tr>`;
+
+      drawFlightChart(document.getElementById('compare-canvas'), selected);
+    }
+
+    function renderGapFinderView(discs) {
+      const tiers = [
+        { label: 'Distance (11–14)', min: 11, max: 15 },
+        { label: 'Control / Hybrid (9–10)', min: 9, max: 10.5 },
+        { label: 'Fairway (6–8)', min: 6, max: 8.5 },
+        { label: 'Midrange (4–5)', min: 4, max: 5.5 },
+        { label: 'Putter / Approach (1–3)', min: 1, max: 3.5 }
+      ];
+      const stabs = ['Very Understable', 'Understable', 'Neutral', 'Overstable', 'Very Overstable'];
+
+      const matrix = document.getElementById('gap-matrix');
+      let html = `<div class="text-[11px] font-mono font-semibold text-g-muted uppercase px-2 py-2">Speed Tier</div>`;
+      stabs.forEach(s => {
+        html += `<div class="text-[10px] font-mono font-semibold text-g-muted uppercase text-center px-1 py-2">${s.replace('Very ', 'V. ')}</div>`;
+      });
+
+      const gapFindings = [];
+      tiers.forEach(tier => {
+        html += `<div class="flex items-center px-2 py-2 text-xs font-medium text-g-text bg-g-bg rounded-lg border border-g-border">${tier.label}</div>`;
+        const rowDiscs = discs.filter(d => d.speed >= tier.min && d.speed <= tier.max);
+        stabs.forEach(stab => {
+          const matches = rowDiscs.filter(d => getStabilityLabel(d) === stab);
+          if (matches.length > 0) {
+            html += `<div class="p-2 rounded-lg bg-g-blue/10 border border-g-blue/40 flex flex-wrap gap-1 content-start min-h-[54px]">
+              ${matches.map(m => `<span class="text-[10px] font-mono font-semibold px-1.5 py-0.5 rounded bg-g-bg text-g-text border border-g-border truncate max-w-full">${escapeHtml(m.name)}</span>`).join('')}
+            </div>`;
+          } else {
+            html += `<div class="p-2 rounded-lg bg-g-bg border border-dashed border-g-border/80 flex items-center justify-center min-h-[54px]">
+              <span class="text-[10px] font-mono text-g-muted/50">Gap</span>
+            </div>`;
+            if (stab !== 'Very Understable' && stab !== 'Very Overstable') {
+              gapFindings.push({ tier: tier.label, stab });
+            }
+          }
+        });
+      });
+      matrix.innerHTML = html;
+
+      const analysis = document.getElementById('gap-analysis');
+      if (gapFindings.length === 0) {
+        analysis.innerHTML = `<div class="bg-g-surface border border-g-blue/40 rounded-lg p-4 text-xs text-g-blue font-mono">Core speed/stability slots are well covered.</div>`;
+      } else {
+        analysis.innerHTML = gapFindings.slice(0, 6).map(g => `
+          <div class="bg-g-surface border border-g-border rounded-lg p-4">
+            <div class="text-[10px] font-mono uppercase text-g-muted">Open Slot</div>
+            <div class="text-sm font-semibold text-g-text mt-0.5">${escapeHtml(g.tier)}</div>
+            <div class="text-xs font-mono text-g-blue mt-1">${escapeHtml(g.stab)}</div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function renderFriendsView() {
+      document.getElementById('my-friend-code').textContent = state.myFriendCode;
+      document.getElementById('friends-count-pill').textContent = String(state.friends.length);
+      document.getElementById('friends-summary').textContent = `${state.friends.length} friend${state.friends.length === 1 ? '' : 's'} connected`;
+
+      const list = document.getElementById('friends-list');
+      const empty = document.getElementById('friends-empty');
+      if (state.friends.length === 0) {
+        list.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+      empty.classList.add('hidden');
+      list.innerHTML = state.friends.map(f => `
+        <div class="bg-g-surface border border-g-border rounded-lg p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h4 class="text-sm font-semibold text-g-text">${escapeHtml(f.name || f.code)}</h4>
+              <p class="text-[11px] font-mono text-g-muted">${escapeHtml(f.code || '')} · ${(f.discs || []).length} discs</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" data-compare-friend="${escapeHtml(f.id)}" class="px-3 py-1.5 rounded-lg bg-g-blue/15 border border-g-blue/40 text-xs font-mono font-semibold text-g-blue hover:bg-g-blue/25">Compare Bag</button>
+              <button type="button" data-remove-friend="${escapeHtml(f.id)}" class="px-2.5 py-1.5 rounded-lg bg-g-bg border border-g-border text-xs font-mono text-g-muted hover:text-[#FF6B6B]">Remove</button>
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2">
+            ${(f.discs || []).map(d => `
+              <div class="bg-g-bg border border-g-border rounded-lg p-2.5 flex items-center justify-between gap-2">
+                <div class="min-w-0">
+                  <div class="text-xs font-semibold text-g-text truncate">${escapeHtml(d.name)}</div>
+                  <div class="text-[10px] font-mono text-g-muted">${d.speed}/${d.glide}/${d.turn}/${d.fade}</div>
+                </div>
+                <button type="button" data-send-compare="${escapeHtml(d.id)}" class="px-2 py-1 rounded bg-g-elevated border border-g-border text-[10px] font-mono text-g-blue hover:border-g-blue shrink-0">+ Chart</button>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+
       list.querySelectorAll('[data-remove-friend]').forEach(btn => {
         btn.addEventListener('click', () => removeFriend(btn.dataset.removeFriend));
       });
       list.querySelectorAll('[data-compare-friend]').forEach(btn => {
         btn.addEventListener('click', () => {
-          const fid = btn.dataset.compareFriend;
-          const friend = state.friends.find(x => x.id === fid);
+          const friend = state.friends.find(x => x.id === btn.dataset.compareFriend);
           if (friend) {
             (friend.discs || []).forEach(d => state.selectedIds.add(d.id));
             state.ownerFilter = 'ALL';
@@ -1141,6 +1377,16 @@
           showToast('Added disc to Flight Compare');
         });
       });
+    }
+
+    function renderAll() {
+      renderBagDropdowns();
+      const filtered = getFilteredDiscs();
+      document.getElementById('disc-count-label').textContent = `${filtered.length} disc${filtered.length === 1 ? '' : 's'}`;
+      renderBagView(filtered);
+      if (state.activeTab === 'compare') renderCompareView(getComparePool());
+      if (state.activeTab === 'gaps') renderGapFinderView(state.discs);
+      if (state.activeTab === 'friends') renderFriendsView();
     }
 
     // ----- Modal Logic -----
@@ -1315,7 +1561,7 @@
       });
     }
 
-    // ----- Persistence Layer (Firestore + graceful localStorage fallback) -----
+    // ----- Persistence Layer (Firestore + non-blocking localStorage fallback) -----
     function persistLocal() {
       try {
         localStorage.setItem(LS_DISCS_KEY, JSON.stringify(state.discs));
@@ -1323,56 +1569,73 @@
       } catch {}
     }
 
+    function getUserCollectionPath(sub) {
+      const uid = state.user?.uid || 'anonymous';
+      return ['users', uid, sub];
+    }
+
     async function saveDiscRecord(record) {
+      const idx = state.discs.findIndex(d => d.id === record.id);
+      if (idx >= 0) state.discs[idx] = record;
+      else state.discs.push(record);
+      persistLocal();
+      renderAll();
+
       if (state.db && state.user && !state.usingLocalFallback) {
-        const ref = doc(state.db, 'artifacts', state.appId, 'users', state.user.uid, 'discs', record.id);
-        await setDoc(ref, record);
-      } else {
-        const idx = state.discs.findIndex(d => d.id === record.id);
-        if (idx >= 0) state.discs[idx] = record;
-        else state.discs.push(record);
-        persistLocal();
-        renderAll();
+        try {
+          const [colName, uid, sub] = getUserCollectionPath('discs');
+          await setDoc(doc(state.db, colName, uid, sub, record.id), record);
+        } catch (err) {
+          console.warn('Firestore save failed, kept locally:', err);
+        }
       }
     }
 
     async function deleteDiscRecord(id) {
       state.selectedIds.delete(id);
+      state.discs = state.discs.filter(d => d.id !== id);
+      persistLocal();
+      renderAll();
+
       if (state.db && state.user && !state.usingLocalFallback) {
-        const ref = doc(state.db, 'artifacts', state.appId, 'users', state.user.uid, 'discs', id);
-        await deleteDoc(ref);
-      } else {
-        state.discs = state.discs.filter(d => d.id !== id);
-        persistLocal();
-        renderAll();
+        try {
+          const [colName, uid, sub] = getUserCollectionPath('discs');
+          await deleteDoc(doc(state.db, colName, uid, sub, id));
+        } catch (err) {
+          console.warn('Firestore delete failed:', err);
+        }
       }
     }
 
     async function saveFriendRecord(friend) {
+      const idx = state.friends.findIndex(f => f.id === friend.id);
+      if (idx >= 0) state.friends[idx] = friend;
+      else state.friends.push(friend);
+      persistLocal();
+      renderAll();
+
       if (state.db && state.user && !state.usingLocalFallback) {
-        const ref = doc(state.db, 'artifacts', state.appId, 'users', state.user.uid, 'friends', friend.id);
-        await setDoc(ref, friend);
-      } else {
-        const idx = state.friends.findIndex(f => f.id === friend.id);
-        if (idx >= 0) state.friends[idx] = friend;
-        else state.friends.push(friend);
-        persistLocal();
-        renderAll();
+        try {
+          const [colName, uid, sub] = getUserCollectionPath('friends');
+          await setDoc(doc(state.db, colName, uid, sub, friend.id), friend);
+        } catch (err) {
+          console.warn('Firestore friend save failed:', err);
+        }
       }
     }
 
     async function removeFriend(friendId) {
       const target = state.friends.find(f => f.id === friendId);
-      if (target) {
-        (target.discs || []).forEach(d => state.selectedIds.delete(d.id));
-      }
+      if (target) (target.discs || []).forEach(d => state.selectedIds.delete(d.id));
+      state.friends = state.friends.filter(f => f.id !== friendId);
+      persistLocal();
+      renderAll();
+
       if (state.db && state.user && !state.usingLocalFallback) {
-        const ref = doc(state.db, 'artifacts', state.appId, 'users', state.user.uid, 'friends', friendId);
-        await deleteDoc(ref);
-      } else {
-        state.friends = state.friends.filter(f => f.id !== friendId);
-        persistLocal();
-        renderAll();
+        try {
+          const [colName, uid, sub] = getUserCollectionPath('friends');
+          await deleteDoc(doc(state.db, colName, uid, sub, friendId));
+        } catch {}
       }
       showToast('Friend removed');
     }
@@ -1386,8 +1649,7 @@
       showToast('Added demo friend Alex M. (4 discs)');
     }
 
-    function loadLocalFallback() {
-      state.usingLocalFallback = true;
+    function loadLocalCacheImmediate() {
       try {
         const savedDiscs = JSON.parse(localStorage.getItem(LS_DISCS_KEY) || 'null');
         const savedFriends = JSON.parse(localStorage.getItem(LS_FRIENDS_KEY) || 'null');
@@ -1398,56 +1660,90 @@
         state.friends = [];
       }
       state.discs.forEach(d => state.selectedIds.add(d.id));
-      document.getElementById('sync-dot').className = 'w-2 h-2 rounded-full bg-g-blue shadow-[0_0_8px_#B8FF57]';
-      document.getElementById('sync-text').textContent = 'Ready (local storage)';
       renderAll();
+    }
+
+    function setSyncStatus(mode, label) {
+      const dot = document.getElementById('sync-dot');
+      const txt = document.getElementById('sync-text');
+      txt.textContent = label;
+      if (mode === 'ok') {
+        dot.className = 'w-2 h-2 rounded-full bg-g-blue shadow-[0_0_8px_#B8FF57]';
+      } else if (mode === 'warn') {
+        dot.className = 'w-2 h-2 rounded-full bg-g-green';
+      } else {
+        dot.className = 'w-2 h-2 rounded-full bg-g-yellow';
+      }
     }
 
     async function initStorage() {
       state.myFriendCode = getMyFriendCode();
-      const dot = document.getElementById('sync-dot');
-      const txt = document.getElementById('sync-text');
+      loadLocalCacheImmediate();
+      setSyncStatus('sync', 'Syncing with Firebase...');
+
+      if (!FIREBASE_CONFIG || !FIREBASE_CONFIG.apiKey || FIREBASE_CONFIG.apiKey.includes('PASTE_')) {
+        state.usingLocalFallback = true;
+        setSyncStatus('warn', 'Offline Mode (local storage)');
+        return;
+      }
+
+      const timeoutId = setTimeout(() => {
+        if (!state.user) {
+          state.usingLocalFallback = true;
+          setSyncStatus('warn', 'Offline Mode (auth timeout — using local storage)');
+        }
+      }, 6000);
+
       try {
-        if (typeof __firebase_config === 'undefined') throw new Error('No cloud config');
-        const firebaseConfig = JSON.parse(__firebase_config);
-        const app = initializeApp(firebaseConfig);
+        const app = initializeApp(FIREBASE_CONFIG);
         const auth = getAuth(app);
         const db = getFirestore(app);
         state.db = db;
 
-        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
-          await signInWithCustomToken(auth, __initial_auth_token);
-        } else {
-          await signInAnonymously(auth);
-        }
-        state.user = auth.currentUser;
-        if (!state.user) throw new Error('Auth failed');
+        onAuthStateChanged(auth, (user) => {
+          if (!user) return;
+          clearTimeout(timeoutId);
+          state.user = user;
+          state.usingLocalFallback = false;
+          setSyncStatus('ok', 'Cloud Synced (Firebase)');
 
-        dot.className = 'w-2 h-2 rounded-full bg-g-blue shadow-[0_0_8px_#B8FF57]';
-        txt.textContent = 'Synced to cloud storage';
+          if (state.unsubDiscs) state.unsubDiscs();
+          if (state.unsubFriends) state.unsubFriends();
 
-        const discsRef = collection(db, 'artifacts', state.appId, 'users', state.user.uid, 'discs');
-        let seeded = false;
-        onSnapshot(discsRef, (snap) => {
-          if (snap.empty && !seeded) {
-            seeded = true;
-            SAMPLE_DISCS.forEach(s => saveDiscRecord(s));
-            return;
-          }
-          state.discs = snap.docs.map(d => ({ id: d.id, ...d.data() }));
-          if (state.selectedIds.size === 0 && state.discs.length > 0) {
-            state.discs.forEach(d => state.selectedIds.add(d.id));
-          }
-          renderAll();
-        }, () => loadLocalFallback());
+          const discsCol = collection(db, 'users', user.uid, 'discs');
+          let seeded = false;
+          state.unsubDiscs = onSnapshot(discsCol, (snap) => {
+            if (snap.empty && !seeded) {
+              seeded = true;
+              SAMPLE_DISCS.forEach(s => setDoc(doc(db, 'users', user.uid, 'discs', s.id), s).catch(() => {}));
+              return;
+            }
+            state.discs = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+            if (state.selectedIds.size === 0 && state.discs.length > 0) {
+              state.discs.forEach(d => state.selectedIds.add(d.id));
+            }
+            persistLocal();
+            renderAll();
+          }, (err) => {
+            console.warn('Firestore discs listener error:', err);
+            state.usingLocalFallback = true;
+            setSyncStatus('warn', 'Offline Mode (Firestore rules/error)');
+          });
 
-        const friendsRef = collection(db, 'artifacts', state.appId, 'users', state.user.uid, 'friends');
-        onSnapshot(friendsRef, (snap) => {
-          state.friends = snap.docs.map(d => ({ id: d.id, ...d.data() }));
-          renderAll();
-        }, () => {});
-      } catch {
-        loadLocalFallback();
+          const friendsCol = collection(db, 'users', user.uid, 'friends');
+          state.unsubFriends = onSnapshot(friendsCol, (snap) => {
+            state.friends = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+            persistLocal();
+            renderAll();
+          }, () => {});
+        });
+
+        await signInAnonymously(auth);
+      } catch (err) {
+        clearTimeout(timeoutId);
+        console.warn('Firebase init failed:', err);
+        state.usingLocalFallback = true;
+        setSyncStatus('warn', 'Offline Mode (local storage)');
       }
     }
 
@@ -1473,16 +1769,109 @@
       btn.addEventListener('click', () => switchTab(btn.dataset.tab));
     });
 
+    document.getElementById('btn-open-add').addEventListener('click', openModalForAdd);
+    document.getElementById('btn-empty-add').addEventListener('click', openModalForAdd);
     document.getElementById('btn-float-add').addEventListener('click', openModalForAdd);
+    document.getElementById('btn-close-modal').addEventListener('click', closeModal);
+    document.getElementById('btn-cancel-modal').addEventListener('click', closeModal);
+
+    document.getElementById('unit-ft').addEventListener('click', () => {
+      state.unit = 'ft';
+      document.getElementById('unit-ft').className = 'px-2.5 py-1 rounded-lg bg-g-blue text-g-bg transition-colors';
+      document.getElementById('unit-m').className = 'px-2.5 py-1 rounded-lg text-g-muted hover:text-g-text transition-colors';
+      renderAll();
+    });
+    document.getElementById('unit-m').addEventListener('click', () => {
+      state.unit = 'm';
+      document.getElementById('unit-m').className = 'px-2.5 py-1 rounded-lg bg-g-blue text-g-bg transition-colors';
+      document.getElementById('unit-ft').className = 'px-2.5 py-1 rounded-lg text-g-muted hover:text-g-text transition-colors';
+      renderAll();
+    });
+
+    document.getElementById('throw-rhbh').addEventListener('click', () => {
+      state.handedness = 'RHBH';
+      document.getElementById('throw-rhbh').className = 'px-2.5 py-1 rounded-lg bg-g-elevated text-g-blue transition-colors';
+      document.getElementById('throw-lhbh').className = 'px-2.5 py-1 rounded-lg text-g-muted hover:text-g-text transition-colors';
+      redrawCompare();
+    });
+    document.getElementById('throw-lhbh').addEventListener('click', () => {
+      state.handedness = 'LHBH';
+      document.getElementById('throw-lhbh').className = 'px-2.5 py-1 rounded-lg bg-g-elevated text-g-blue transition-colors';
+      document.getElementById('throw-rhbh').className = 'px-2.5 py-1 rounded-lg text-g-muted hover:text-g-text transition-colors';
+      redrawCompare();
+    });
+
+    document.getElementById('btn-select-all').addEventListener('click', () => {
+      getComparePool().forEach(d => state.selectedIds.add(d.id));
+      renderCompareView(getComparePool());
+    });
+    document.getElementById('btn-clear-all').addEventListener('click', () => {
+      state.selectedIds.clear();
+      renderCompareView(getComparePool());
+    });
+
+    document.getElementById('bag-filter').addEventListener('change', (e) => {
+      state.bagFilter = e.target.value;
+      renderAll();
+    });
+    document.querySelectorAll('.type-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.typeFilter = btn.dataset.type;
+        document.querySelectorAll('.type-chip').forEach(c => {
+          const active = c.dataset.type === state.typeFilter;
+          c.className = active
+            ? 'type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-blue text-g-bg border border-g-blue'
+            : 'type-chip px-3 py-1 rounded-full text-xs font-medium bg-g-elevated text-g-muted border border-g-border hover:text-g-text';
+        });
+        renderAll();
+      });
+    });
+    document.getElementById('search-input').addEventListener('input', (e) => {
+      state.search = e.target.value;
+      renderAll();
+    });
 
     document.getElementById('btn-copy-code').addEventListener('click', () => {
       const code = state.myFriendCode;
-      const ta = document.createElement('textarea');
-      ta.value = code;
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand('copy'); showToast(`Copied ${code}`); }
-      catch { showToast(`Friend Code: ${code}`); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(() => showToast(`Copied ${code}`)).catch(() => showToast(`Friend Code: ${code}`));
+      } else {
+        showToast(`Friend Code: ${code}`);
+      }
+    });
+
+    document.getElementById('add-friend-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const rawCode = document.getElementById('friend-code-input').value.trim().toUpperCase();
+      if (!rawCode) { showToast('Enter a Friend Code'); return; }
+      const nick = document.getElementById('friend-name-input').value.trim() || rawCode;
+      await saveFriendRecord({
+        id: `friend-${rawCode.toLowerCase().replace(/[^a-z0-9]/g, '')}`,
+        code: rawCode,
+        name: nick,
+        discs: []
+      });
+      document.getElementById('friend-code-input').value = '';
+      document.getElementById('friend-name-input').value = '';
+      showToast(`Connected ${nick}`);
+    });
+
+    document.getElementById('btn-add-demo-friend').addEventListener('click', addDemoFriend);
+    document.getElementById('btn-empty-demo-friend').addEventListener('click', addDemoFriend);
+
+    const dropzone = document.getElementById('dropzone');
+    const photoInput = document.getElementById('photo-input');
+    dropzone.addEventListener('click', () => photoInput.click());
+    photoInput.addEventListener('change', async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      state.modalImageBase64 = await compressImageFile(file);
+      document.getElementById('photo-preview').src = state.modalImageBase64;
+      document.getElementById('photo-preview').classList.remove('hidden');
+      document.getElementById('photo-placeholder').classList.add('hidden');
+      document.getElementById('btn-clear-photo').classList.remove('hidden');
+    });
+
     ['f-speed', 'f-glide', 'f-turn', 'f-fade', 'f-color', 'f-wear-slider'].forEach(id => {
       document.getElementById(id).addEventListener('input', updateModalPreview);
       document.getElementById(id).addEventListener('change', updateModalPreview);
@@ -1525,7 +1914,8 @@
     // ----- CSV Export & Import -----
     function csvEscape(val) {
       const s = String(val ?? '');
-      return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+      return /[",
+]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
     }
 
     document.getElementById('btn-export-csv').addEventListener('click', () => {
@@ -1538,7 +1928,8 @@
         (d.shotShapes || []).join(';'),
         (d.beatInHistory || []).map(h => `${h.date}: ${h.note}`).join(' | ')
       ].map(csvEscape).join(','));
-      const csv = [headers.join(','), ...rows].join('\n');
+      const csv = [headers.join(','), ...rows].join('
+');
       const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
@@ -1560,7 +1951,9 @@
       if (!file) return;
       try {
         const text = await file.text();
-        const lines = text.split(/\r?\n/).filter(Boolean);
+        const lines = text.split(/
+?
+/).filter(Boolean);
         if (lines.length < 2) { showToast('CSV has no disc rows'); return; }
         let imported = 0;
         for (let i = 1; i < lines.length; i++) {
@@ -1607,6 +2000,7 @@
         showToast('Could not parse CSV file');
       }
     });
+
     document.getElementById('btn-clear-photo').addEventListener('click', () => {
       state.modalImageBase64 = '';
       photoInput.value = '';
@@ -1837,7 +2231,6 @@
 
     window.addEventListener('load', () => {
       initStorage();
-      // Register Service Worker safely for GitHub Pages / HTTPS PWA hosting
       if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.protocol === 'http:')) {
         navigator.serviceWorker.register('sw.js').catch(() => {});
       }
